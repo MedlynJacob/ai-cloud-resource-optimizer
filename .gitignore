@@ -18,3 +18,8 @@ __pycache__/
 .pytest_cache/
 .coverage
 .vscode/
+
+grafana_data_backup.tar.gz
+grafana_recovered.db
+grafana_recovery.sql
+*.db

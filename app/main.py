@@ -1,4 +1,4 @@
-
+from prometheus_fastapi_instrumentator import Instrumentator
 from fastapi import FastAPI
 from datetime import datetime, timezone
 
@@ -9,6 +9,8 @@ app = FastAPI(
     version="1.0.0"
 )
 
+# Set up Prometheus monitoring for metric collection
+Instrumentator().instrument(app).expose(app)
 
 @app.get("/")
 def root():
